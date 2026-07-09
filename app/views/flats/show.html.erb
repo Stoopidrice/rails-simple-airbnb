@@ -1,0 +1,31 @@
+
+
+  <div class="container mt-4" class="row" col-8>
+    <div>
+      <div class="card p-4 mb-3">
+        <h2 class="mb-1"><%= @flat.name %></h2>
+          <h6 class="card-subtitle mb-2 text-body-secondary"><%= @flat.address %></h6>
+      </div>
+    </div>
+    <div class="card p-4 mb-3">
+      <h2>A bit more about this place...</h2>
+        <p><%= @flat.description %></p>
+    </div>
+
+
+
+
+  <div>
+    <h2>Book now! </h2>
+      <div class="mb-3">
+    <label for="formGroupExampleInput" class="form-label">From:</label>
+    <input type="date" class="form-control" id="from" placeholder="Example input placeholder">
+  </div>
+  <div class="mb-3">
+    <label for="formGroupExampleInput2" class="form-label">To:</label>
+    <input type="date" class="form-control" id="to" placeholder="Another input placeholder">
+    <button type="button" class="btn btn-success">Book</button>
+  </div>
+  </div>
+  </div>
+</div>

@@ -7,3 +7,13 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+10.times do
+  Flat.create!(
+  name: Faker::Company.name,
+  address: Faker::Address.street_address,
+  description: Faker::Cannabis.health_benefit,
+  price_per_night: rand(75..700),
+  number_of_guests: rand(1..8)
+)
+puts "done planting seeds!"
+end
